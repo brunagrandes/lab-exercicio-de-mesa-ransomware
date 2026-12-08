@@ -1,0 +1,7 @@
+processo,dono,sistema,mtpd_h,rto_h,rpo_h,restauracao_atual_h,perda_dados_atual_h
+Acesso aos projetos nos canteiros,Projetos e Obras,Nuvem de Projetos,48,24,4,8,1
+E-mail com clientes e fornecedores,Todos,E-mail (SaaS),48,24,24,4,0
+Compras de materiais,Suprimentos,ERP,72,48,24,96,24
+Pagamento de fornecedores,Financeiro,ERP,120,48,24,96,24
+Faturamento de medições,Financeiro,ERP,168,72,24,96,24
+Folha de pagamento,RH,Sistema de folha (SaaS),240,120,24,24,24
